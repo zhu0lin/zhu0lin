@@ -1,10 +1,15 @@
-![Header](./github-header.png)
+# Hi, I'm Zhuolin!
 
-# Hi, I'm Zhuolin Li
+I'm a CS student in my senior year at CUNY City College of New York. I like working across backend and ML, especially tools with a clear real world use.
 
-CS student at CUNY City College of New York. I interned at AT&T on ML for network anomaly detection, built GenAI agent workflows in research, and shipped fullstack payment features in industry. I like working across backend and ML, especially tools with a clear real world use.
+Portfolio: https://zhu0lin.github.io
 
-CodePath Technical Fellow · ACM City College Treasurer
+## Some things I've been learning lately
+<ul>
+  <li>Agentic workflows</li>
+  <li>GPU Programming</li>
+  <li>The Caro Kann opening ♟️</li>
+</ul>
 
 ## GitHub Activity
 
